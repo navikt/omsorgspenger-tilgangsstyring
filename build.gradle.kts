@@ -11,7 +11,7 @@ val nettyVersion = "4.2.21.Final"
 val appMainClass = "no.nav.omsorgspenger.AppKt"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("org.sonarqube") version "7.6.0.18749"
     jacoco
