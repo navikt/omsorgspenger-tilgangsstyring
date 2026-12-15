@@ -6,7 +6,7 @@ val junitVersion = "6.1.3"
 val assertJVersion = "3.27.7"
 val mockkVersion = "1.14.13"
 val okhttpVersion = "5.5.1"
-val nettyVersion = "4.2.21.Final"
+val nettyVersion = "4.2.22.Final"
 
 val appMainClass = "no.nav.omsorgspenger.AppKt"
 
