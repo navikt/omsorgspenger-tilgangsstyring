@@ -1,4 +1,4 @@
-FROM ghcr.io/navikt/sif-baseimages/java-chainguard-25:2026.12.17.1429Z
+FROM ghcr.io/navikt/sif-baseimages/java-chainguard-25:2026.12.21.0858Z
 LABEL org.opencontainers.image.source=https://github.com/navikt/omsorgspenger-tilgangsstyring
 
 COPY build/libs/app.jar /app/app.jar
